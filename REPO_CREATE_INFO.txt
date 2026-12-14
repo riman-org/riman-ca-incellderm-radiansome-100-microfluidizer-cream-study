@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-ca-incellderm-radiansome-100-microfluidizer-cream-study
+Description (322/350 chars): RIMAN Skincare & INCELLDERM RADIANSOME 100 Microfluidizer Cream (Canada): Clinical & Microclimate Evaluation of INCELLDERM Radiansome 100 Microfluidizer Cream in Canada... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/ca-incellderm-radiansome-100-microfluidizer-cream-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/ca-incellderm-radiansome-100-microfluidizer-cream-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-ca-incellderm-radiansome-100-microfluidizer-cream-study
+GitHub Pages URL: https://riman-org.github.io/riman-ca-incellderm-radiansome-100-microfluidizer-cream-study/

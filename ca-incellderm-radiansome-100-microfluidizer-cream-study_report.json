@@ -851,5 +851,9 @@
       ],
       "conclusion": "L'évaluation RIMAN RESEARCH de la crème Radiansome 100 Microfluidizer d'INCELLDERM au Canada démontre une formulation puissante avec des capacités supérieures de réparation de la barrière, comme en témoigne un taux d'approbation Top-2-Box de 97,0 % pour son complexe Céramide/Squalane. Cependant, le succès commercial est actuellement entravé par des lacunes significatives en matière de notoriété de la marque et de confiance réglementaire, reflétées par un NPS négatif de -2,0. Les données confirment que, bien que le produit excelle dans le traitement de la sécheresse induite par l'hiver — une préoccupation pour 99,5 % des utilisateurs canadiens —, les consommateurs restent sceptiques quant à la proposition de valeur prix/qualité et à la base probatoire de ses affirmations botaniques. Les stratégies futures doivent pivoter d'un marketing purement sensoriel vers une éducation basée sur les preuves, utilisant les endossements des cliniques B2B pour valider la technologie « Radiansome 100 ». En abordant la barrière du « Manque de Données Cliniques » et en améliorant la transparence autour de la conformité de Santé Canada, RIMAN peut convertir efficacement le segment passif substantiel en promoteurs fidèles, assurant ainsi un pied de guerre compétitif sur le marché anti-âge canadien face aux alternatives traditionnelles au rétinol."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
